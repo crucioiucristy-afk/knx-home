@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: knx-home-controller
+    runtime: python
+    buildCommand: pip install cryptography
+    startCommand: python cloud_server.py
+    plan: free
